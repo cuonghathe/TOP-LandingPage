@@ -158,18 +158,21 @@ button.signBtn:hover{
 }
 
 .quote-section p{
+  font-style: italic;
   margin-left:32px ;
   margin-right: 32px;
   margin-bottom: 12px;
   line-height: 1.5;
   font-size: 36px;
   font-weight: 300;
-  color: #1f2937;
+  color: #696969;
 }
 
 .quote-section .arthor{
   font-weight: 800;
   float: right;
+  color: #1f2937;
+
 }
 
 .contect-sec{
